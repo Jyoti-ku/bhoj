@@ -1,10 +1,10 @@
 const mysql = require("mysql2/promise")
-
+import dotenv from "dotenv";
 const db = mysql.createPool({
- host: "localhost",
- user: "root",
- password: "Admin@123",
- database: "ecommerce_db"
+ host: process.env.HOST,
+ user: process.env.USER,
+ password: process.env.PASSWORD,
+ database: process.env.DATABASE
 })
 
 console.log("MySQL Connected !!")
